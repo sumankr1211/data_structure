@@ -1,2 +1,0 @@
--> dynamic programing is bottom up approach , here we solve small problem and store it , from small problem we try to solve large problem.
-    eg. fib0nacci sequence 
