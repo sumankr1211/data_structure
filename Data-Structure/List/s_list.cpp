@@ -136,20 +136,22 @@ class s_list{
 
 
 
+/*
+    below code is just to test correctness of above class method 
+*/
 
 
-
-int main(){
-    s_list a = {5,1,2 ,3 ,4 ,5};
-    a.iter_self();
-    a.insert_end(10);
-    a.iter_self();
-    a.insert_front(10);
-    a.iter_self();
-    a.insert(1,99);
-    a.iter_self();
-    a.insert(9,99);
-    a.iter_self();
-    a.remove(9);
-    a.iter_self();
-}
+// int main(){
+//     s_list a = {5,1,2 ,3 ,4 ,5};
+//     a.iter_self();
+//     a.insert_end(10);
+//     a.iter_self();
+//     a.insert_front(10);
+//     a.iter_self();
+//     a.insert(1,99);
+//     a.iter_self();
+//     a.insert(9,99);
+//     a.iter_self();
+//     a.remove(9);
+//     a.iter_self();
+// }
