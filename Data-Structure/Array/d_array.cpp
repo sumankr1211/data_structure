@@ -30,6 +30,12 @@ typedef class d_array{
         int arr_size ;
 
     public:
+        d_array(){
+            arr = (int *)malloc((1)*sizeof(int));
+            arr_len = 0 ;
+            arr_size = 1;
+        }
+    
         d_array(int count , ...){
             arr = (int *)malloc((2*count)*sizeof(int));
             arr_len = count ;
@@ -113,7 +119,7 @@ typedef class d_array{
         }
 
         
-};
+}d_array;
 
 
 /*
