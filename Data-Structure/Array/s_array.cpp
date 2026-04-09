@@ -5,7 +5,12 @@
 /*
     -> s_array function take variable number of argument , with first argument being number of other argument
         eg . s_array(3,1 ,2 3);
-    -> 
+    -> has function like 
+    iter_self : 
+    get (index):
+    set (index , value):
+    len () :
+    remove (index):
 */
 /*
 
@@ -89,13 +94,17 @@ typedef class s_array{
 
 
 
-int main(){
-    s_array a = {5,2,3,4,5,6};
-    a.iter_self();
+/*
+    below code is just to check correctness of above class implementation
+*/
+
+// int main(){
+//     s_array a = {5,2,3,4,5,6};
+//     a.iter_self();
 //     s_array b(5,2,3,4,5,6);
 //     b.iter_self();
-    a.len();
-    printf("length : %d \n",(a.len()));
-    a.remove(3);
-    a.iter_self();
-}
+//     a.len();
+//     printf("length : %d \n",(a.len()));
+//     a.remove(3);
+//     a.iter_self();
+// }
